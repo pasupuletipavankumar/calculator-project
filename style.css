@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+*{
+    font-family: "roboto";
+}
+.bg-container{
+    background:linear-gradient(rgb(37, 82, 206),black);
+    height:100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator-border{
+    height:400px;
+    width:300px;
+    border-radius: 10px;
+    background-color: grey;
+    display: flex;
+    flex-direction: column;
+    padding:10px;
+    box-shadow: 0 0 20px black;
+}
+
+.calculator-value{
+    width:80%;
+    padding:30px;
+    align-self: center;
+    border-radius: 10px;
+    border-width: 0px;
+    margin-top:10px;
+}
+
+.button{
+    height:50px;
+    width:50px;
+    border-radius: 10px;
+    border-width: 0px;
+    color:white;
+    background:linear-gradient(rgb(37, 82, 206),black);
+    box-shadow: 0 0 10px black;
+}
+
+.clear{
+ background:linear-gradient(red);
+}
+
+.operator{
+    background:linear-gradient(orange);
+    color:black;
+}
+
+.row1{
+    margin-top:10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.calculate{
+    background:linear-gradient(green);
+    width:100px;
+    align-self: left;
+}
